@@ -67,7 +67,7 @@ export function Footer() {
           <div className="md:col-span-7">
             <div className="mono-label">Reach Us · NAP</div>
             <address className="mt-4 not-italic text-sm leading-relaxed" style={{ color: "var(--color-text-secondary)" }}>
-              <div className="display" style={{ color: "var(--color-text-primary)", fontSize: "1.05rem" }}>Salt &amp; Tide Creative LLC</div>
+              <div className="display" style={{ color: "var(--color-text-primary)", fontSize: "1.05rem" }}>WIREDTIDES LLC</div>
               <div>Edmonds, WA 98020 · United States</div>
               <div className="mt-2">
                 <a className="ul-grow" href="mailto:hello@salttidecreative.com">hello@salttidecreative.com</a>
@@ -92,7 +92,7 @@ export function Footer() {
         <hr className="hr-tide my-12" />
 
         <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4 text-xs" style={{ color: "var(--color-text-muted)", fontFamily: "var(--font-mono)" }}>
-          <div>© {new Date().getFullYear()} SALT &amp; TIDE CREATIVE LLC. ALL RIGHTS RESERVED.</div>
+          <div>© {new Date().getFullYear()} WIREDTIDES LLC. ALL RIGHTS RESERVED.</div>
           <div className="flex items-center gap-5">
             <Link className="ul-grow" href="/privacy-policy">Privacy</Link>
             <Link className="ul-grow" href="/terms-of-service">Terms</Link>
